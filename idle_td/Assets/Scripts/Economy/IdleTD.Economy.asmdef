@@ -1,0 +1,16 @@
+{
+    "name": "IdleTD.Economy",
+    "rootNamespace": "IdleTD.Economy",
+    "references": [
+        "IdleTD.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

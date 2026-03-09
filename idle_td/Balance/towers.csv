@@ -1,0 +1,19 @@
+# Tower balance parameters
+# tower_id: unique identifier for this tower type
+# display_name: shown in UI
+# base_cost: Supplies cost to place (first tower = 100 per GDD)
+# base_damage: damage per hit at level 1
+# base_range: targeting range in grid cells at level 1
+# base_fire_rate: shots per second at level 1
+# unlock_wave: wave number at which this tower becomes available
+# upgrade_cost_base: base Supplies cost for first upgrade
+# upgrade_cost_scaling: multiplier per level for upgrade cost (1.5^level per GDD)
+# damage_scaling: multiplier per level for damage (1.2^level)
+# range_scaling: additive range bonus per level
+# fire_rate_scaling: multiplier per level for fire rate
+# sell_refund_pct: percentage of total invested refunded on sell (75% per GDD)
+tower_id,display_name,base_cost,base_damage,base_range,base_fire_rate,unlock_wave,upgrade_cost_base,upgrade_cost_scaling,damage_scaling,range_scaling,fire_rate_scaling,sell_refund_pct
+gatling,Gatling Gun,100,5,2.5,2.0,1,50,1.5,1.2,0.05,1.05,0.75
+cannon,Cannon,200,25,2.0,0.5,25,100,1.5,1.2,0.05,1.03,0.75
+sniper,Sniper Tower,300,50,4.0,0.3,50,150,1.5,1.2,0.1,1.02,0.75
+frost,Frost Tower,250,8,2.5,1.0,100,125,1.5,1.2,0.05,1.04,0.75

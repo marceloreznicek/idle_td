@@ -1,0 +1,5 @@
+key,display_name,base_hp,speed,coin_reward,damage_to_gate
+walker,Walker,1,1.0,1,10
+runner,Runner,0.5,2.0,1,5
+brute,Brute,3,0.5,2,25
+boss,Boss,100,0.8,10,50

@@ -1,0 +1,17 @@
+{
+    "name": "IdleTD.City",
+    "rootNamespace": "IdleTD.City",
+    "references": [
+        "IdleTD.Core",
+        "IdleTD.Economy"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

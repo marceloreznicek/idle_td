@@ -1,0 +1,16 @@
+{
+    "name": "IdleTD.Data",
+    "rootNamespace": "IdleTD.Data",
+    "references": [
+        "IdleTD.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

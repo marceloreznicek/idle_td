@@ -1,0 +1,17 @@
+{
+    "name": "IdleTD.Enemies",
+    "rootNamespace": "IdleTD.Enemies",
+    "references": [
+        "IdleTD.Core",
+        "IdleTD.Economy"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

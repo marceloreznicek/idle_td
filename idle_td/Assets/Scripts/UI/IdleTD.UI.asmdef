@@ -1,0 +1,20 @@
+{
+    "name": "IdleTD.UI",
+    "rootNamespace": "IdleTD.UI",
+    "references": [
+        "IdleTD.Core",
+        "IdleTD.Economy",
+        "IdleTD.Towers",
+        "IdleTD.Enemies",
+        "IdleTD.City"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,6 @@
+# Grid configuration
+# Key, Value, Description
+key,value,description
+columns,6,Number of columns in the TD grid
+rows,8,Number of rows in the TD grid
+cell_size,1.0,World-space size of each grid cell (units)

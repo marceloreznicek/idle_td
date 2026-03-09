@@ -1,0 +1,8 @@
+# Economy balance parameters
+# Key, Value, Description
+key,value,description
+starting_coins,50,Initial Coins given to player at game start or after prestige
+starting_supplies,0,Initial Supplies given to player at game start or after prestige
+starting_memories,0,Initial Memories (only relevant for first-ever game start)
+max_offline_hours,4,Maximum hours of offline income accumulation
+offline_income_rate,1.0,Multiplier for offline income vs online (1.0 = same rate)
